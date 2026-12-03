@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:000000,100:8323b5&section=header&text=%E2%8B%86%CB%9A%CB%96%C2%B0Planejador%20Financeiro%E2%8B%86%CB%9A%CB%96%C2%B0&fontSize=18&fontColor=deaaf9&fontAlignY=34" alt="Planejador Financeiro"/>
+<div align="center">
+  <img src="./assets/readme/cabecalho.svg" width="100%" alt="Planejador Financeiro"/>
+</div>
 
 <!-- Seção: Visão Geral -->
 <div align="center">
@@ -36,11 +38,11 @@
 
 <br>
 
-## ⋆˚✮ Contexto
+## <img src="./assets/readme/titulo-contexto.svg" width="100%" alt="⋆˚✮ Contexto"/>
 
 Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Planejador mostra o que vai acontecer: o dinheiro é separado em caixinhas (a do dia a dia, a das contas, as de cada objetivo), as contas fixas, as entradas previstas e as faturas do cartão entram num plano mês a mês, e o aplicativo projeta os próximos meses para responder a pergunta que importa: quanto dá para gastar agora sem faltar para as contas que vêm depois. Funciona como aplicativo instalado no celular e no computador, com a conta sincronizada entre os aparelhos.
 
-## ⋆˚✮ Funcionalidades
+## <img src="./assets/readme/titulo-funcionalidades.svg" width="100%" alt="⋆˚✮ Funcionalidades"/>
 
 | Recurso | O que faz |
 | :--- | :--- |
@@ -56,7 +58,7 @@ Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Pla
 | Avisos | Lembra contas a vencer e pendências de meses anteriores, com lixeira para restaurar o que foi dispensado |
 | Backup | Gera uma cópia dos dados em arquivo e restaura essa cópia em um acesso novo |
 
-## ⋆˚✮ Destaques técnicos
+## <img src="./assets/readme/titulo-destaques-tecnicos.svg" width="100%" alt="⋆˚✮ Destaques técnicos"/>
 
 - **Motor de projeção em lógica pura** — todo o cálculo financeiro (plano do mês, projeção, sobra, faturas, resumo semanal) vive num módulo sem dependência de interface, testável de forma isolada.
 - **Mês de caixa único** — compra no crédito conta no mês da fatura e conta paga adiantada conta no mês do pagamento; todos os cálculos usam a mesma regra, então gráfico, sobra e plano sempre correspondem entre si.
@@ -71,7 +73,7 @@ Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Pla
 - **Publicação contínua** — cada atualização da versão principal é construída e publicada automaticamente no Cloudflare.
 - **Personalização** — cor de destaque escolhida pelo usuário (roxo, rosa claro ou vermelho), aplicada por variáveis CSS em todo o aplicativo.
 
-## ⋆˚✮ Demonstração
+## <img src="./assets/readme/titulo-demonstracao.svg" width="100%" alt="⋆˚✮ Demonstração"/>
 
 ⋆˚✮ Telas reais do aplicativo, com dados de exemplo.
 
@@ -97,7 +99,7 @@ Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Pla
 <img src="./prints/computador-historico.png" width="100%" alt="Histórico no computador" />
 </details>
 
-## ⋆˚✮ Aprofundamento do Projeto
+## <img src="./assets/readme/titulo-aprofundamento-do-projeto.svg" width="100%" alt="⋆˚✮ Aprofundamento do Projeto"/>
 
 ### ✮ Como funciona
 
@@ -139,14 +141,16 @@ O Planejador é um produto em uso, e o código-fonte é mantido em repositório 
 
 A demonstração abre em [rhebecca-taih.github.io/planejador-financeiro-vitrine](https://rhebecca-taih.github.io/planejador-financeiro-vitrine/). Os botões no topo alternam entre celular e computador e mostram estados prontos do aplicativo: dentro do app, tela de entrada, carregando, cofre abrindo, meta batida, visão de usuário comum, pendência de mês passado e modo sem internet.
 
-## ⋆˚✮ Stack
+## <img src="./assets/readme/titulo-stack.svg" width="100%" alt="⋆˚✮ Stack"/>
 
 `React 18` · `Vite 5` · `Supabase` · `JavaScript` · `CSS` · `Service Worker (PWA)` · `Capacitor` · `jsdom` · `esbuild` · `Cloudflare Workers`
 
-## ⋆˚✮ Autora
+## <img src="./assets/readme/titulo-autora.svg" width="100%" alt="⋆˚✮ Autora"/>
 
 Feito por [Rhebecca Santos](https://linkedin.com/in/rhebecca-tainara)
 
 <sub>Licença em [LICENSE](./LICENSE)</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:8323b5,100:000000&section=footer" alt=""/>
+<div align="center">
+  <img src="./assets/readme/rodape.svg" width="100%" alt="Feito com amor por Rhebecca"/>
+</div>
