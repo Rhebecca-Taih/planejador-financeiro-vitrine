@@ -30,7 +30,11 @@
 
 <h2 align="center"><samp>⋆˚✮ Contexto</samp></h2>
 
-Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Planejador mostra o que vai acontecer: o dinheiro é separado em caixinhas, as contas fixas, as entradas previstas e as faturas do cartão entram em um plano mês a mês, e o aplicativo projeta os próximos meses para responder à pergunta que importa: quanto dá para gastar agora sem faltar para as contas que ainda vão chegar.
+<br>
+
+<img align="left" width="36" src="./assets/readme/icone-info-4.svg" alt=""/> Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Planejador mostra o que vai acontecer: o dinheiro é separado em caixinhas, as contas fixas, as entradas previstas e as faturas do cartão entram em um plano mês a mês, e o aplicativo projeta os próximos meses para responder à pergunta que importa: quanto dá para gastar agora sem faltar para as contas que ainda vão chegar.
+
+<br>
 
 <h2 align="center"><samp>⋆˚✮ Funcionalidades</samp></h2>
 
@@ -45,19 +49,35 @@ Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Pla
 
 <h2 align="center"><samp>⋆˚✮ Destaques técnicos</samp></h2>
 
-- **Motor de projeção em lógica pura:** todo o cálculo financeiro vive em um módulo sem dependência de interface, testável de forma isolada.
-- **Mês de caixa único:** compra no crédito conta no mês da fatura, e conta paga adiantada conta no mês do pagamento; gráfico, sobra e plano usam a mesma regra.
-- **Saldo sempre real:** gastos e transferências ficam limitados ao saldo da caixinha, e uma previsão que não fecha aparece como "Falta R$ X".
-- **Modo sem internet:** lançamentos feitos offline entram em uma fila local com identificadores temporários e são enviados ao reconectar, cada um uma única vez.
-- **Ações seguras:** toda exclusão pede confirmação, ações podem ser desfeitas por 7 segundos e os botões que gravam ignoram o clique repetido.
-- **Dados isolados por usuário:** cada tabela no Supabase é protegida por Row Level Security; cada pessoa lê e grava apenas os próprios dados.
-- **Trava local por PIN:** derivado com PBKDF2 e guardado só no aparelho.
-- **Conferência com o banco:** compara o saldo do aplicativo com o saldo real e oferece o lançamento que acerta a diferença.
-- **Prévia com dados fictícios:** um banco simulado gera o aplicativo inteiro em um único HTML, com estados prontos, sem login e sem tocar nos dados reais. É ela que roda na demonstração ao vivo.
-- **Testes automatizados de interface:** 20 suítes em jsdom cobrem as telas e os cálculos, sem acesso à internet.
-- **PWA instalável:** cache versionado, atalhos no ícone e layout próprio para computador, com menu lateral e duas colunas.
-- **Publicação contínua:** cada atualização da versão principal é construída e publicada automaticamente no Cloudflare.
-- **Personalização:** cor de destaque escolhida pelo usuário, aplicada por variáveis CSS em todo o aplicativo.
+<br>
+
+<img align="left" width="36" src="./assets/readme/icone-engrenagem.svg" alt=""/> **Motor de projeção em lógica pura:** todo o cálculo financeiro vive em um módulo sem dependência de interface, testável de forma isolada.
+
+<img align="left" width="36" src="./assets/readme/icone-agenda.svg" alt=""/> **Mês de caixa único:** compra no crédito conta no mês da fatura, e conta paga adiantada conta no mês do pagamento; gráfico, sobra e plano usam a mesma regra.
+
+<img align="left" width="36" src="./assets/readme/icone-moeda.svg" alt=""/> **Saldo sempre real:** gastos e transferências ficam limitados ao saldo da caixinha, e uma previsão que não fecha aparece como "Falta R$ X".
+
+<img align="left" width="36" src="./assets/readme/icone-nuvem.svg" alt=""/> **Modo sem internet:** lançamentos feitos offline entram em uma fila local com identificadores temporários e são enviados ao reconectar, cada um uma única vez.
+
+<img align="left" width="36" src="./assets/readme/icone-desfazer.svg" alt=""/> **Ações seguras:** toda exclusão pede confirmação, ações podem ser desfeitas por 7 segundos e os botões que gravam ignoram o clique repetido.
+
+<img align="left" width="36" src="./assets/readme/icone-camadas.svg" alt=""/> **Dados isolados por usuário:** cada tabela no Supabase é protegida por Row Level Security; cada pessoa lê e grava apenas os próprios dados.
+
+<img align="left" width="36" src="./assets/readme/icone-trava.svg" alt=""/> **Trava local por PIN:** derivado com PBKDF2 e guardado só no aparelho.<br><br>
+
+<img align="left" width="36" src="./assets/readme/icone-alvo.svg" alt=""/> **Conferência com o banco:** compara o saldo do aplicativo com o saldo real e oferece o lançamento que acerta a diferença.
+
+<img align="left" width="36" src="./assets/readme/icone-olho.svg" alt=""/> **Prévia com dados fictícios:** um banco simulado gera o aplicativo inteiro em um único HTML, com estados prontos, sem login e sem tocar nos dados reais. É ela que roda na demonstração ao vivo.
+
+<img align="left" width="36" src="./assets/readme/icone-certo.svg" alt=""/> **Testes automatizados de interface:** 20 suítes em jsdom cobrem as telas e os cálculos, sem acesso à internet.<br><br>
+
+<img align="left" width="36" src="./assets/readme/icone-baixar.svg" alt=""/> **PWA instalável:** cache versionado, atalhos no ícone e layout próprio para computador, com menu lateral e duas colunas.
+
+<img align="left" width="36" src="./assets/readme/icone-atualizar.svg" alt=""/> **Publicação contínua:** cada atualização da versão principal é construída e publicada automaticamente no Cloudflare.
+
+<img align="left" width="36" src="./assets/readme/icone-pincel.svg" alt=""/> **Personalização:** cor de destaque escolhida pelo usuário, aplicada por variáveis CSS em todo o aplicativo.<br><br>
+
+<br>
 
 <h2 align="center"><samp>⋆˚✮ Aprofundamento do Projeto</samp></h2>
 
@@ -72,7 +92,7 @@ Planilhas e aplicativos de controle de gastos mostram o que já aconteceu. O Pla
 
 <h3 align="center"><samp>✮ Pré-Requisitos</samp></h3>
 
-O Planejador é um produto em uso, e o código-fonte é mantido em repositório privado. Este repositório está publicado como peça de portfólio e reúne a apresentação do projeto e a demonstração ao vivo, que roda direto no navegador, sem instalação. Os botões no topo da demonstração alternam entre celular e computador e mostram estados prontos, como meta batida, pendência de mês passado e modo sem internet.
+<img align="left" width="36" src="./assets/readme/icone-info-4.svg" alt=""/> O Planejador é um produto em uso, e o código-fonte é mantido em repositório privado. Este repositório está publicado como peça de portfólio e reúne a apresentação do projeto e a demonstração ao vivo, que roda direto no navegador, sem instalação. Os botões no topo da demonstração alternam entre celular e computador e mostram estados prontos, como meta batida, pendência de mês passado e modo sem internet.
 
 <div align="center">
   <img src="./assets/readme/ferramenta-react-18.svg" width="412" alt="React 18: interface"/>
